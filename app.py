@@ -296,9 +296,7 @@ def main():
         show_intro(query_tool, script_tool)
 
     intro = st.Page(intro_page, title="도구 소개", default=True)
-    st.navigation([intro, query_tool, script_tool,
-                   st.Page("lee_prj/customer_inquiry_app.py", title="고객 문의 분석"),
-                   st.Page("lee_prj/receipt_app.py", title="영수증 분석")], position="top").run()
+    st.navigation([intro, query_tool, script_tool], position="top").run()
 
 
 if __name__ == "__main__":
